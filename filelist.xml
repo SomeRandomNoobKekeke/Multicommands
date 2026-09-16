@@ -1,2 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Multicommands [source]" corepackage="false" modversion="1.0.0" />
+<contentpackage name="Multicommands [source]" corepackage="false" modversion="1.0.0">
+  <Text file="%ModDir%/Texts/English.xml" />
+</contentpackage>
