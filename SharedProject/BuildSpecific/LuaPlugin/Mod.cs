@@ -1,12 +1,13 @@
 ﻿using Barotrauma;
 using Microsoft.Xna.Framework;
 using Barotrauma.LuaCs;
+using System.IO;
 
 namespace Multicommands
 {
   public partial class Mod : IAssemblyPlugin
   {
-    public static ISettings Settings { get; private set; } = new Settings();
+    public static Settings Settings { get; private set; } = new Settings();
     public IPluginManagementService PluginService { get; set; }
     public ContentPackage Package;
 
@@ -19,9 +20,15 @@ namespace Multicommands
 
       Settings.Load(Path.Combine(Package.Dir, "Settings.xml"));
     }
+    public partial void DisposeBuildSpecific()
+    {
+
+    }
+
     public void Initialize() => Init();
     public void OnLoadCompleted() { }
     public void PreInitPatching() { }
+
   }
 
 }
