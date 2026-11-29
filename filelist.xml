@@ -1,4 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Multicommands [source]" corepackage="false" modversion="1.0.0">
-  <Text file="%ModDir%/Texts/English.xml" />
+<contentpackage name="Multicommands" modversion="2.0.0" corepackage="False" steamworkshopid="3283189496" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
 </contentpackage>
